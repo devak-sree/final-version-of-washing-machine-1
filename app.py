@@ -632,7 +632,7 @@ dialog::backdrop {
                   font-size="10"
                   font-weight="bold"
                   letter-spacing="2">
-                ZARM
+                
             </text>
 
             <!-- Programme dial -->
